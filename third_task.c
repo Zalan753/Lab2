@@ -3,15 +3,25 @@
 
 int main()
 {
-    // declare variables
-
-    // get user input
-
-    /* calculate the discriminant   <-- this is a comment for multiple lines
-     the discriminant is: b² - 4ac
-    */
-
-    // according to the value of the discriminant, calculate the roots and print the results
-
+    int a, b, c;
+    float x1, x2;
+    printf("ax^2+bx+c\nGive the value of a:");
+    scanf("%d", &a);
+    printf("Give the value of b:");
+    scanf("%d", &b);
+    printf("Give the value of c:");
+    scanf("%d", &c);
+    if (b*b - 4*a*c < 0) {
+        printf("No solutions");
+    }
+    if (b*b - 4*a*c == 0) {
+        x1 = -b/(2*a);
+        printf("The solution is %f", x1);
+    }
+    if (b*b - 4*a*c > 0) {
+        x1 = (-b + sqrt(b*b-4*a*c))/(2*a);
+        x2 = (-b - sqrt(b*b - 4*a*c))/(2*a);
+        printf("The solutions are %f, %f", x1,x2);
+    }
     return 0;
 }
